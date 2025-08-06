@@ -1,0 +1,89 @@
+.icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #60c528 0%, #008406 100%);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+.html {
+    mask-size: contain;
+    mask: url('svgs/html-124-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/html-124-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.css {
+    mask-size: contain;
+    mask: url('svgs/css3-02-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/css3-02-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.spring {
+    mask-size: contain;
+    mask: url('svgs/spring-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/spring-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.react {
+    mask-size: contain;
+    mask: url('svgs/react-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/react-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.postgre {
+    mask-size: contain;
+    mask: url('svgs/postgresql-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/postgresql-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.php {
+    mask-size: contain;
+    mask: url('svgs/php01-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/php01-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.mysql {
+    mask-size: contain;
+    mask: url('svgs/mysql-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/mysql-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.bootstrap {
+    mask-size: contain;
+    mask: url('svgs/bootstrap-fill-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/bootstrap-fill-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.js {
+    mask-size: contain;
+    mask: url('svgs/javascript-155-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/javascript-155-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.java {
+    mask-size: contain;
+    mask: url('svgs/java-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/java-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
+
+.csharp {
+    mask-size: contain;
+    mask: url('svgs/c-sharp-16-svgrepo-com.svg') no-repeat center;
+    -webkit-mask: url('svgs/c-sharp-16-svgrepo-com.svg') no-repeat center;
+    -webkit-mask-size: contain;
+}
